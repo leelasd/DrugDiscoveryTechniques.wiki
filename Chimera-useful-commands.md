@@ -18,4 +18,4 @@ $ csplit --digits=2  --quiet --prefix=outfile DAAAML.pdbqt "/ENDMDL/+1" "{*}"
 $ for i in `ls outfile*`; do nn=`grep ZINC $i|awk '{print $4}'`; mv -f $i "$nn".pdbqt ; done
 ```
 
-{% gist 5555251 %}
+{% gist 5555251 gist.md %}
