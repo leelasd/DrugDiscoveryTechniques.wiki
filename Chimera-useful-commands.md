@@ -17,3 +17,5 @@ for splitting the file and then renaming them to ZINC files
 $ csplit --digits=2  --quiet --prefix=outfile DAAAML.pdbqt "/ENDMDL/+1" "{*}"
 $ for i in `ls outfile*`; do nn=`grep ZINC $i|awk '{print $4}'`; mv -f $i "$nn".pdbqt ; done
 ```
+
+<script src="https://gist.github.com/leelasd/08ba3592fe1829fdec2a.js"></script>
