@@ -23,7 +23,8 @@ $ for i in `ls outfile*`; do nn=`grep ZINC $i|awk '{print $4}'`; mv -f $i "$nn".
 Once autodock is done top 20% of ligands are chosen and correction due to conformer focusing is performed. For more information of conformer focusing please see 
 
 This code is in Chimera to make RMSD calculations of ligand conformers easy. 
-```
+
+```python
 import chimera
 from chimera import runCommand as rc
 from chimera.replyobj import status
