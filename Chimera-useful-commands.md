@@ -50,7 +50,10 @@ for num in range(tot_confs):
         rc("match #%d #2"%(num+3))
 
 ```
-Use `chimera --nogui rsmd.py` to run  this code. 
+Use `chimera --nogui ` to run  this code. 
+
+Results got from  the RMSD calculation is used to find out best matching conformer with Bound conformation. This analysis and final correction is done using code below. 
+
 ```python
 import pandas as pd
 import os
