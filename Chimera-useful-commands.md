@@ -88,3 +88,10 @@ print 'ZINC29590302', 'S1',aff_dict[1] , corr[1],aff_dict[1] + corr[1]
 print 'ZINC29590302', 'S2',aff_dict[2] , corr[2],aff_dict[2] + corr[2]
 print 'ZINC29590302', 'S3',aff_dict[3] , corr[3],aff_dict[3] + corr[3]
 ```
+
+## OpenBabel commands
+
+for finding similarity between bound ligand and the zinc database 
+```
+obabel ../../../BINDERS/C2E.sdf *.sdf -ofpt -xfFP3
+```
