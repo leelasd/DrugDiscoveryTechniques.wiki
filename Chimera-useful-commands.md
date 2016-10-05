@@ -94,4 +94,5 @@ print 'ZINC29590302', 'S3',aff_dict[3] , corr[3],aff_dict[3] + corr[3]
 for finding similarity between bound ligand and the zinc database 
 ```
 obabel ../../../BINDERS/C2E.sdf *.sdf -ofpt -xfFP3
+obabel ../../../BINDERS/C2E.sdf -ofpt -xs -xfFP4 -ofs  ## TO save the fingerprint file
 ```
