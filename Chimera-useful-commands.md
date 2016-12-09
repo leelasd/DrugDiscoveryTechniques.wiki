@@ -96,3 +96,23 @@ for finding similarity between bound ligand and the zinc database
 obabel ../../../BINDERS/C2E.sdf *.sdf -ofpt -xfFP3
 obabel ../../../BINDERS/C2E.sdf -ofpt -xs -xfFP4 -ofs  ## TO save the fingerprint file
 ```
+
+## Fingerprints and Clustering 
+
+https://iwatobipen.wordpress.com/2016/03/13/jp-clustering-with-python-and-rdkit/
+
+https://github.com/llazzaro/jarvispatrick
+
+https://nbviewer.jupyter.org/github/tentrillion/ipython_notebooks/blob/master/genetic_vs_chemical_distance_try_2.ipynb
+
+https://nbviewer.jupyter.org/github/tentrillion/ipython_notebooks/blob/master/hierarchical_clustering_of_chemical_structures.ipynb
+
+https://nbviewer.jupyter.org/github/tentrillion/ipython_notebooks/blob/master/smarts_queries_in_rdkit.ipynb
+
+https://nbviewer.jupyter.org/github/tentrillion/ipython_notebooks/blob/master/dbscan_with_unequal_cluster_sizes.ipynb
+
+https://nbviewer.jupyter.org/github/tentrillion/ipython_notebooks/blob/master/chemical_similarity_in_python.ipynb
+
+https://nbviewer.jupyter.org/github/tentrillion/ipython_notebooks/blob/master/analyzing_structures_of_SGTC_compound_libraries.ipynb
+
+https://nbviewer.jupyter.org/github/tentrillion/ipython_notebooks/blob/master/analyzing_structures_of_SGTC_compound_libraries.ipynb
